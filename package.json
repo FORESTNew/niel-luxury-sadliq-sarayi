@@ -1,0 +1,12 @@
+{
+  "name": "ag-ciceyim-site",
+  "private": true,
+  "type": "commonjs",
+  "description": "Ağ Çiçəyim şadlıq sarayı — sayt və admin panel",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,8 @@
+# never publish the admin password or temporary files
+admin.config.json
+data.backup.json
+*.tmp
+uploads/.up-*
+node_modules/
+.DS_Store
+Thumbs.db

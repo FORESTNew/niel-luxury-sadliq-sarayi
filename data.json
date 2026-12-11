@@ -1,0 +1,96 @@
+{
+  "demo": true,
+  "contact": {
+    "phone": "(012) 430 95 66",
+    "wa1": "+994 50 430 95 66",
+    "wa2": "",
+    "instagram": "niel_saray",
+    "open": "",
+    "close": "",
+    "address": {
+      "az": "Ceyhun Səlimov küç. 18A, 3-cü mikrorayon dairəsinin yanı, Bakı",
+      "ru": "ул. Джейхуна Салимова, 18А, у круга 3-го микрорайона, Баку",
+      "en": "18A Jeyhun Salimov St, by the 3rd Microdistrict circle, Baku"
+    },
+    "maps": "https://maps.app.goo.gl/NVWVKxSY6EkckekF8"
+  },
+  "rating": {
+    "value": 4.5,
+    "count": 107,
+    "source": "Google"
+  },
+  "halls": {
+    "toy": "",
+    "banket": ""
+  },
+  "gallery": [],
+  "videos": [],
+  "instagramReels": [
+    {
+      "id": "DgciHh-IkZB",
+      "cover": "uploads/cover-dgcihh-ikzb.jpg"
+    },
+    {
+      "id": "DOa2FChCIYy",
+      "cover": "uploads/cover-doa2fchciyy.jpg"
+    },
+    {
+      "id": "DfkAbZ_NJbJ",
+      "cover": "uploads/cover-dfkabz-njbj.jpg"
+    }
+  ],
+  "events": [
+    {
+      "img": "assets/ev-toy.webp",
+      "title": {
+        "az": "Toy",
+        "ru": "Свадьба",
+        "en": "Wedding"
+      },
+      "text": {
+        "az": "Səhnə, işıq şousu və canlı musiqi ilə bütün gecə — gəlinin girişindən son rəqsə qədər.",
+        "ru": "Весь вечер со сценой, световым шоу и живой музыкой — от выхода невесты до последнего танца.",
+        "en": "The whole evening with a stage, light show and live music, from the bride's entrance to the last dance."
+      }
+    },
+    {
+      "img": "assets/ev-nisan.webp",
+      "title": {
+        "az": "Nişan",
+        "ru": "Помолвка",
+        "en": "Engagement"
+      },
+      "text": {
+        "az": "İki ailənin tanışlığı üçün zərif, yığcam məclis.",
+        "ru": "Изящный камерный вечер для знакомства двух семей.",
+        "en": "An elegant, smaller evening for two families to meet."
+      }
+    },
+    {
+      "img": "assets/ev-adgunu.webp",
+      "title": {
+        "az": "Ad günü və yubiley",
+        "ru": "День рождения и юбилей",
+        "en": "Birthday and jubilee"
+      },
+      "text": {
+        "az": "Banket zalında tort, musiqi və sürpriz anlarla bayram.",
+        "ru": "Праздник в банкетном зале: торт, музыка и сюрпризы.",
+        "en": "A celebration in the banquet hall with cake, music and surprises."
+      }
+    },
+    {
+      "img": "assets/ev-banket.webp",
+      "title": {
+        "az": "Korporativ tədbir",
+        "ru": "Корпоратив",
+        "en": "Corporate event"
+      },
+      "text": {
+        "az": "Şirkət gecələri, ilsonu tədbirləri və qonaq qəbulları üçün banket zalı.",
+        "ru": "Банкетный зал для корпоративов, новогодних вечеров и приёмов.",
+        "en": "A banquet hall for company evenings, year-end parties and receptions."
+      }
+    }
+  ]
+}

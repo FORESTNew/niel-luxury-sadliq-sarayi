@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Niel Luxury — şadlıq sarayı, Bakı</title>
+<meta name="description" content="Niel şadlıq sarayı: toy, nişan, ad günü, yubiley və korporativ tədbirlər. Bakı, Ceyhun Səlimov küç. 18A, 3-cü mikrorayon dairəsinin yanı. Tel: (012) 430 95 66.">
+<meta property="og:title" content="Niel Luxury — şadlıq sarayı">
+<meta property="og:description" content="Niel şadlıq sarayı möhtəşəm və xoş anlarınızı unudulmaz edəcək. Bakı, Ceyhun Səlimov küç. 18A.">
+<meta property="og:image" content="assets/ev-banket.jpg">
+<meta name="theme-color" content="#0D0A12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230D0A12'/%3E%3Cpath d='M12 44 15 20 25 31 32 15 39 31 49 20 52 44Z' fill='none' stroke='%23D9B873' stroke-width='2.6' stroke-linejoin='round'/%3E%3Cpath d='M13 49H51' stroke='%23D9B873' stroke-width='2.6'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,400;1,500&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/obj-crown.webp" type="image/webp">
+<link rel="preload" as="image" href="assets/obj-chandelier.webp" type="image/webp">
+
+<!-- Open-source libraries from GitHub (via jsDelivr):
+     GSAP + ScrollTrigger  github.com/greensock/GSAP      — load sequence, parallax, scroll scenes
+     Lenis                 github.com/darkroomengineering/lenis — smooth scrolling
+     Swiper                github.com/nolimits4web/swiper  — events carousel
+     GLightbox             github.com/biati-digital/glightbox — photo lightbox
+     Object cutouts made with rembg (github.com/danielgatis/rembg) from Gemini renders. -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/css/glightbox.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.css">
+
+<script type="application/ld+json" id="ld">
+{
+  "@context": "https://schema.org",
+  "@type": "EventVenue",
+  "name": "Niel Luxury — şadlıq sarayı",
+  "telephone": ["+994124309566", "+994504309566"],
+  "image": "assets/ev-banket.jpg",
+  "sameAs": ["https://www.instagram.com/niel_saray/"],
+  "address": { "@type": "PostalAddress", "streetAddress": "Ceyhun Səlimov küç. 18A", "addressLocality": "Bakı", "postalCode": "AZ1111", "addressCountry": "AZ" },
+  "geo": { "@type": "GeoCoordinates", "latitude": 40.4042504, "longitude": 49.8171857 },
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.5", "reviewCount": "107" }
+}
+</script>
+
+<style>
+:root{
+  --paper:#FFFFFF;
+  --pearl:#F8F5EF;
+  --champ:#F1E3C8;
+  --ink:#16110C;
+  --ink-2:#2A221A;
+  --muted:#6A6056;
+  --gold:#B08A45;
+  --gold-deep:#8B6A2C;
+  --gold-hi:#E8D3A0;
+  --hair:rgba(22,17,12,.12);
+  --foil:linear-gradient(100deg,#8B6A2C 0%,#C9A35A 16%,#F3E4B8 30%,#B48A3F 46%,#EAD39B 60%,#9C7631 78%,#D7BB7A 100%);
+  --display:"Unbounded", "Onest", system-ui, sans-serif;
+  --sans:"Onest", system-ui, sans-serif;
+  --serif:"Playfair Display", Georgia, serif;
+  --r:22px;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,svg,picture{display:block}
+a{color:inherit}
+::selection{background:var(--gold-hi)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1320px;margin:0 auto;padding:0 40px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:#fff;padding:8px 14px;z-index:99}
+.skip:focus{left:8px}
+.num{font-variant-numeric:tabular-nums}
+h1,h2,h3{margin:0;font-family:var(--display);font-weight:700;letter-spacing:-.03em;line-height:1.02}
+.foil{background:var(--foil);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.it{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0}
+
+/* ===== Buttons ===== */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:999px;font:600 15.5px/1 var(--sans);text-decoration:none;cursor:pointer;border:0;transition:transform .25s,background .25s,color .25s,box-shadow .25s;white-space:nowrap}
+.btn-ink{background:var(--ink);color:#fff;box-shadow:0 10px 24px -10px rgba(22,17,12,.55)}
+.btn-ink:hover{background:var(--ink-2);transform:translateY(-1px)}
+.btn-gold{background:linear-gradient(100deg,#B99250,#E6CB8E 45%,#B48A3F 75%,#CDA65F);background-size:200% 100%;color:var(--ink);box-shadow:0 10px 24px -12px rgba(139,106,44,.7)}
+.btn-gold:hover{background-position:100% 0}
+.btn-line{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn-line:hover{background:var(--ink);color:#fff}
+.btn svg{flex:none}
+
+/* ===== Header ===== */
+header.top{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s,box-shadow .35s}
+header.top.solid{background:rgba(255,255,255,.94);box-shadow:0 1px 0 var(--hair);-webkit-backdrop-filter:saturate(1.4);backdrop-filter:saturate(1.4)}
+.top .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:84px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 19px/1 var(--display);letter-spacing:-.03em}
+.logo sup{font:500 11px var(--sans);color:var(--gold-deep);margin-left:2px;letter-spacing:0}
+nav.main{display:flex;gap:34px}
+nav.main a{text-decoration:none;font-size:15px;font-weight:500}
+nav.main a:hover{color:var(--gold-deep)}
+.right{display:flex;justify-content:flex-end;align-items:center;gap:22px}
+.lang{display:flex;gap:2px}
+.lang button{background:none;border:0;font:500 14px var(--sans);padding:6px;color:var(--muted);cursor:pointer;border-bottom:1.5px solid transparent}
+.lang button[aria-pressed="true"]{color:var(--ink);border-color:var(--gold)}
+.cta-link{display:inline-flex;align-items:center;gap:14px;text-decoration:none;font-weight:600;font-size:15px;padding:10px 0;border-bottom:1.5px solid var(--ink)}
+.cta-link:hover{color:var(--gold-deep);border-color:var(--gold)}
+
+/* ===== Hero ===== */
+.hero{position:relative;height:100svh;min-height:720px;overflow:hidden;background:
+  radial-gradient(70% 55% at 50% 108%, #E9D3A4 0%, rgba(233,211,164,0) 70%),
+  radial-gradient(60% 50% at 50% 50%, #FFFDF8 0%, rgba(255,253,248,0) 70%),
+  linear-gradient(180deg,#FFFFFF 0%,#FAF4E8 55%,#F1E3C8 100%)}
+.lights{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.lights path{fill:none;stroke:url(#lineGold);stroke-width:1.2;opacity:.75}
+.giant{position:absolute;left:50%;top:53%;transform:translate(-50%,-50%);z-index:2;margin:0;
+  font:800 11.4vw/0.86 var(--display);letter-spacing:-.05em;white-space:nowrap;color:var(--ink);text-align:center}
+.giant .w{display:inline-block}
+.o{position:absolute;pointer-events:none;will-change:transform;filter:drop-shadow(0 30px 40px rgba(60,40,10,.25)) drop-shadow(0 6px 10px rgba(60,40,10,.18))}
+.o img{width:100%;height:auto}
+.o-orchid{left:2.5vw;top:8vh;width:min(25vw,420px);z-index:1;transform:rotate(-10deg)}
+.o-rings{right:9vw;top:9vh;width:min(19vw,330px);z-index:3;transform:rotate(12deg)}
+.o-lotus{left:19vw;bottom:-3vh;width:min(23vw,400px);z-index:3;transform:rotate(-8deg)}
+.o-champ{right:2vw;bottom:-6vh;width:min(14vw,240px);z-index:3;transform:rotate(14deg)}
+.hero-foot{position:absolute;left:0;right:0;bottom:28px;z-index:4}
+.hero-foot .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.down{display:flex;align-items:center;gap:16px;text-decoration:none;font-weight:500;font-size:15px}
+.down span.c{width:54px;height:54px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--ink);display:grid;place-items:center;transition:background .25s,color .25s}
+.down:hover span.c{background:var(--ink);color:#fff}
+.hero-note{text-align:right;font-size:14.5px;line-height:1.45;max-width:24ch}
+
+/* ===== Intro ===== */
+.intro{padding:120px 0 110px}
+.intro .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:72px;align-items:end}
+.intro h2{font-size:clamp(36px,4.4vw,64px);font-weight:700}
+.intro h2 .it{font-size:1.02em;color:var(--gold-deep);letter-spacing:-.01em}
+.intro p.lead{font-size:19px;color:var(--muted);max-width:46ch;margin:26px 0 34px}
+.intro .actions{display:flex;flex-wrap:wrap;gap:12px}
+.ticks{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font-size:14px;color:var(--muted)}
+.ticks span{display:inline-flex;align-items:center;gap:8px}
+.ticks svg{color:var(--gold)}
+.card-rate{background:var(--ink);color:#fff;border-radius:var(--r);padding:34px 34px 30px;position:relative;overflow:hidden}
+.card-rate::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(closest-side,rgba(217,184,115,.45),rgba(217,184,115,0))}
+.card-rate .big{font:800 86px/0.9 var(--display);letter-spacing:-.05em}
+.card-rate .stars{display:flex;gap:3px;color:#D9B873;margin:14px 0 10px}
+.card-rate p{margin:0 0 22px;color:#CFC6BB;font-size:15.5px}
+.card-rate a{color:#fff;font-weight:600;text-decoration:none;border-bottom:1.5px solid #D9B873;padding-bottom:4px}
+.status-row{display:flex;align-items:center;gap:10px;margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.14);font-size:15px}
+.dot{width:8px;height:8px;border-radius:50%;background:#8C847B}
+.dot.open{background:#5CC28A;box-shadow:0 0 0 4px rgba(92,194,138,.18)}
+
+/* ===== Section titles ===== */
+.sec{padding:120px 0}
+.sec-top{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;margin-bottom:56px}
+.sec-top h2{font-size:clamp(40px,5.6vw,86px);max-width:12ch}
+.sec-top p{margin:0;color:var(--muted);max-width:40ch}
+
+/* ===== Events ===== */
+#events{background:var(--pearl);border-radius:40px 40px 0 0}
+.events-clip{overflow:hidden;margin-right:-40px;padding-right:40px}
+.ev{height:auto;background:var(--paper);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column}
+.ev picture{aspect-ratio:4/5;overflow:hidden}
+.ev img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.ev:hover img{transform:scale(1.05)}
+.ev picture.noimg{background:radial-gradient(80% 60% at 50% 40%,#FFFFFF,#F1E3C8)}
+.ev .body{padding:24px 26px 28px}
+.ev h3{font-size:26px;margin-bottom:8px}
+.ev p{margin:0;color:var(--muted);font-size:15.5px}
+.ev-nav{display:flex;align-items:center;gap:22px;margin-top:40px}
+.ev-nav .swiper-pagination{position:static;flex:1;height:2px;background:var(--hair)}
+.ev-nav .swiper-pagination-progressbar-fill{background:var(--ink)}
+.ev-nav button{width:56px;height:56px;border-radius:50%;border:0;box-shadow:inset 0 0 0 1.5px var(--ink);background:transparent;color:var(--ink);cursor:pointer;display:grid;place-items:center;transition:background .25s,color .25s}
+.ev-nav button:hover{background:var(--ink);color:#fff}
+.ev-nav button.swiper-button-disabled{opacity:.3;cursor:default}
+
+/* ===== Night (Instagram reels) ===== */
+#night{background:#0F0C09;color:#fff;position:relative;overflow:hidden;border-radius:40px;margin:0 16px}
+#night .grid-lines{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.55}
+#night .grid-lines path{stroke:url(#lineGold);stroke-width:1;fill:none}
+#night .sec-top p{color:#BDB3A7}
+.plaque{display:inline-flex;align-items:center;gap:12px;padding:12px 22px;border-radius:999px;background:var(--foil);background-size:200% 100%;color:var(--ink);font:500 italic 20px/1 var(--serif);margin-bottom:26px}
+.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;position:relative;z-index:1}
+.reel{border-radius:var(--r);overflow:hidden;background:#1A140F;height:640px;position:relative}
+.reel iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block;background:#fff}
+.reel .ig-card{z-index:2}
+.reel .ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:24px;color:var(--ink);background:var(--pearl);font-size:15px}
+.ig-card{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:6px;padding:26px 24px;background:#1A140F center/cover no-repeat;color:#fff;text-decoration:none;overflow:hidden}
+.ig-card::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,12,9,.10) 0%,rgba(15,12,9,.35) 45%,rgba(15,12,9,.86) 100%);transition:background .4s}
+.ig-card:hover::before{background:linear-gradient(180deg,rgba(15,12,9,0) 0%,rgba(15,12,9,.25) 45%,rgba(15,12,9,.8) 100%)}
+.ig-card > *{position:relative}
+.ig-card.nocover{background:radial-gradient(90% 60% at 50% 38%,#3A2C1C 0%,#1A140F 60%,#120E0A 100%)}
+.ig-card.nocover::before{background:linear-gradient(180deg,rgba(15,12,9,0) 50%,rgba(15,12,9,.6) 100%)}
+.ig-card .lotus-bg{position:absolute;left:50%;top:44%;width:78%;transform:translate(-50%,-50%);color:rgba(217,184,115,.22)}
+.ig-card .lotus-bg svg{width:100%;height:auto}
+.ig-card .play{position:absolute;left:50%;top:44%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:var(--foil);background-size:200% 100%;display:grid;place-items:center;color:var(--ink);box-shadow:0 16px 36px -10px rgba(0,0,0,.7);transition:transform .35s}
+.ig-card:hover .play{transform:translate(-50%,-50%) scale(1.07)}
+.ig-card .lbl{font:700 20px/1.2 var(--display);letter-spacing:-.02em;max-width:16ch}
+.ig-card .handle{display:inline-flex;align-items:center;gap:8px;font-size:14.5px;color:var(--gold-hi)}
+.reel.vid{height:auto;aspect-ratio:9/16;background:#000;cursor:pointer}
+.reel.vid video{width:100%;height:100%;object-fit:cover;display:block}
+.reel .snd{position:absolute;right:14px;bottom:14px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.94);color:var(--ink);display:grid;place-items:center;cursor:pointer;z-index:2}
+.reel .cap{position:absolute;left:18px;right:76px;bottom:22px;color:#fff;font-weight:600;font-size:16px;line-height:1.3;text-shadow:0 1px 10px rgba(0,0,0,.7);z-index:2}
+.reel.vid::after{content:"";position:absolute;inset:auto 0 0 0;height:30%;background:linear-gradient(transparent,rgba(0,0,0,.45));pointer-events:none}
+.night-foot{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:36px;position:relative;z-index:1;flex-wrap:wrap}
+.night-foot p{margin:0;color:#BDB3A7}
+
+/* ===== Halls ===== */
+.halls{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.hall{border-radius:var(--r);background:var(--pearl);padding:44px 44px 40px;position:relative;overflow:hidden;min-height:420px;display:flex;flex-direction:column;justify-content:flex-end}
+.hall figure{position:absolute;inset:0;margin:0;display:none}
+.hall figure.loaded{display:block}
+.hall figure img{width:100%;height:100%;object-fit:cover}
+.hall figure.loaded + .body{background:rgba(255,255,255,.94);border-radius:16px;padding:26px 28px;margin:-16px}
+.hall .body{position:relative}
+.hall .tag{font:500 italic 20px/1 var(--serif);color:var(--gold-deep);margin-bottom:14px;display:block}
+.hall h3{font-size:clamp(34px,3.4vw,50px);margin-bottom:14px}
+.hall p{margin:0 0 20px;color:var(--muted);max-width:42ch}
+.hall ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.hall li{font-size:14px;font-weight:500;padding:8px 14px;border-radius:999px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--hair)}
+.hall .o-deco{position:absolute;right:-20px;top:-34px;width:170px;height:auto;opacity:.95;transform:rotate(18deg);filter:drop-shadow(0 20px 30px rgba(60,40,10,.2))}
+.hall figure.loaded ~ .o-deco{display:none}
+
+/* ===== Gallery (real photos) ===== */
+#gallery{display:none}
+#gallery.has{display:block}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.grid a{display:block;aspect-ratio:3/4;overflow:hidden;border-radius:16px;background:var(--pearl)}
+.grid img{width:100%;height:100%;object-fit:cover;transition:transform .9s}
+.grid a:hover img{transform:scale(1.05)}
+
+/* ===== Steps ===== */
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:s}
+.steps li{border-radius:var(--r);background:var(--pearl);padding:34px 32px 36px;position:relative}
+.steps li::before{counter-increment:s;content:counter(s);display:block;font:800 64px/1 var(--display);letter-spacing:-.05em;margin-bottom:28px;background:var(--foil);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.steps h3{font-size:22px;margin-bottom:10px;letter-spacing:-.02em}
+.steps p{margin:0;color:var(--muted)}
+
+/* ===== Contact ===== */
+.contact{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
+.panel{border-radius:var(--r);padding:44px;background:var(--pearl)}
+.panel.dark{background:var(--ink);color:#fff}
+.panel h3{font-size:28px;margin-bottom:26px;letter-spacing:-.02em}
+form.req{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.field{display:grid;gap:6px}
+.field.full{grid-column:1/-1}
+label{font-size:14px;font-weight:500;color:var(--muted)}
+input,select,textarea{font:400 17px var(--sans);color:var(--ink);background:var(--paper);border:0;border-radius:14px;padding:14px 16px;min-height:54px;width:100%;box-shadow:inset 0 0 0 1px var(--hair);transition:box-shadow .2s}
+select{appearance:none;background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2316110C' stroke-width='1.5'/%3E%3C/svg%3E") right 16px center no-repeat}
+textarea{min-height:100px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;box-shadow:inset 0 0 0 2px var(--gold)}
+.err{font-size:14px;color:#A3362B}
+.err:empty{display:none}
+.submit-row{display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center;margin-top:6px}
+.hint{font-size:14px;color:var(--muted)}
+.info{margin:0 0 24px}
+.info div{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.info div:first-child{padding-top:0}
+.info dt{color:#BDB3A7;font-size:14px;padding-top:2px}
+.info dd{margin:0}
+.info a{text-decoration:none}
+.info a:hover{color:var(--gold-hi)}
+.map{border-radius:16px;overflow:hidden;aspect-ratio:16/10;background:#2A221A}
+.map iframe{width:100%;height:100%;border:0;filter:grayscale(.9) contrast(.95)}
+.panel.dark .btn-line{color:#fff;box-shadow:inset 0 0 0 1.5px #fff;margin-top:18px}
+.panel.dark .btn-line:hover{background:#fff;color:var(--ink)}
+
+/* ===== Footer ===== */
+footer{padding:100px 0 0;overflow:hidden}
+footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px 40px;padding-bottom:40px;border-bottom:1px solid var(--hair)}
+footer .row div{display:grid;gap:6px;font-size:16px}
+footer .row h4{margin:0 0 6px;font:500 14px var(--sans);color:var(--muted)}
+footer .row a{text-decoration:none}
+footer .row a:hover{color:var(--gold-deep)}
+footer .mega{font:800 12.2vw/1.18 var(--display);letter-spacing:-.06em;white-space:nowrap;text-align:center;margin:24px 0 0;padding:.04em 0 .1em;user-select:none}
+footer .copy{display:flex;justify-content:space-between;gap:20px;font-size:14px;color:var(--muted);padding:16px 0 40px}
+
+.demo-bar{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:70;display:flex;align-items:center;gap:10px;padding:9px 16px;border-radius:999px;background:rgba(22,17,12,.88);color:#EFE6D8;font-size:13px;line-height:1.3;box-shadow:0 10px 30px -10px rgba(0,0,0,.5);max-width:calc(100% - 24px)}
+.demo-bar b{color:#E8D3A0;font-weight:600}
+.callbar{display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;gap:10px}
+.callbar .btn{flex:1;min-height:54px;padding:0 10px}
+
+/* ===== Responsive ===== */
+@media (max-width:1080px){
+  nav.main{display:none}
+  .top .wrap{grid-template-columns:1fr auto}
+  .intro .wrap,.contact{grid-template-columns:1fr;gap:40px}
+  .reels{grid-template-columns:1fr 1fr}
+  .halls{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .sec-top{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 20px}
+  .top .wrap{height:66px}
+  .right .cta-link{display:none}
+  header.top{background:rgba(255,255,255,.94);box-shadow:0 1px 0 var(--hair)}
+  .hero{height:92svh;min-height:640px}
+  .giant{top:50%;font-size:17.2vw;line-height:.92;white-space:normal}
+  .giant .w{display:block}
+  .o-orchid{left:-8vw;top:9vh;width:42vw}
+  .o-rings{right:-4vw;top:12vh;width:40vw}
+  .o-lotus{left:-6vw;bottom:9vh;width:50vw}
+  .o-champ{right:2vw;bottom:4vh;width:24vw}
+  .hero-foot{bottom:92px}
+  .hero-note{display:none}
+  .intro{padding:80px 0 70px}
+  .card-rate .big{font-size:68px}
+  .sec{padding:80px 0}
+  #events{border-radius:28px 28px 0 0}
+  .events-clip{margin-right:-20px;padding-right:20px}
+  #night{margin:0 8px;border-radius:28px}
+  .reels{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:82%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+  .reel{height:600px;scroll-snap-align:start}
+  .hall{padding:30px 24px 28px;min-height:360px}
+  .hall .o-deco{display:none}
+  .panel{padding:28px 22px}
+  form.req{grid-template-columns:1fr}
+  .info div{grid-template-columns:1fr;gap:2px}
+  .grid{grid-template-columns:1fr 1fr;gap:8px}
+  footer .copy{flex-direction:column;padding-bottom:100px}
+  .callbar{display:flex}
+  .demo-bar{bottom:84px;font-size:12px;padding:7px 14px}
+  .demo-bar span{display:none}
+}
+
+/* ===== Niel Luxury theme: night stage, gold foil ===== */
+:root{
+  --paper:#0D0A12; --pearl:#16111F; --surface:#1E1729;
+  --ink:#F2EBDD; --ink-2:#FFFFFF; --muted:#B6AB9B;
+  --gold:#C9A35A; --gold-deep:#E0BF7A; --gold-hi:#EBD49C; --hair:rgba(242,235,221,.14);
+  --display:"Playfair Display", Georgia, serif;
+}
+body{background:var(--paper);color:var(--ink)}
+h1,h2,h3{letter-spacing:-.01em}
+.btn-ink{background:var(--ink);color:var(--paper);box-shadow:none}
+.btn-ink:hover{background:#fff}
+.btn-line{color:var(--ink);box-shadow:inset 0 0 0 1.5px rgba(242,235,221,.5)}
+.btn-line:hover{background:var(--ink);color:var(--paper)}
+.btn-gold{color:#120D18}
+header.top.solid{background:rgba(13,10,18,.9);box-shadow:0 1px 0 var(--hair)}
+.logo{font-family:"Cinzel",var(--display);font-weight:700;font-size:20px;letter-spacing:.08em}
+.logo sup{font:500 9.5px var(--sans);letter-spacing:.32em;color:var(--gold);margin-left:6px}
+.cta-link{border-color:var(--gold)}
+.hero{background:
+  radial-gradient(40% 36% at 50% 50%, rgba(110,70,230,.30), rgba(110,70,230,0) 70%),
+  radial-gradient(30% 30% at 10% 88%, rgba(184,55,143,.24), rgba(184,55,143,0) 70%),
+  radial-gradient(30% 30% at 90% 84%, rgba(70,95,235,.22), rgba(70,95,235,0) 70%),
+  linear-gradient(180deg,#08060C 0%,#110C1A 55%,#0D0A12 100%)}
+.hero::before{content:"";position:absolute;left:0;right:0;top:-8%;height:95%;z-index:0;pointer-events:none;opacity:.5;filter:blur(8px);
+  background:
+    conic-gradient(from 168deg at 26% -6%, transparent 0deg, rgba(150,120,255,.38) 7deg, transparent 15deg),
+    conic-gradient(from 178deg at 74% -6%, transparent 0deg, rgba(225,95,190,.30) 7deg, transparent 15deg)}
+.lights path{opacity:.35}
+.giant{color:var(--gold);top:58%;font-family:"Cinzel","Playfair Display",serif;font-weight:700;font-size:19vw;line-height:.86;letter-spacing:.04em}
+.giant .w{background:var(--foil);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+.giant .lux{display:block;font:500 1.5vw/1 var(--sans);letter-spacing:1.15em;margin:2vw 0 0 1.15em;color:var(--gold-hi)}
+.o{filter:drop-shadow(0 30px 50px rgba(0,0,0,.65)) drop-shadow(0 0 28px rgba(201,163,90,.14))}
+.o-chandelier{left:3vw;top:6vh;width:min(15.5vw,265px);z-index:1;transform:rotate(-6deg)}
+.o-crown{left:calc(50% - min(8.5vw,140px));top:7vh;width:min(17vw,280px);z-index:3;transform:rotate(-4deg)}
+.o-mic{right:7vw;bottom:17vh;width:min(8vw,135px);z-index:3;transform:rotate(16deg)}
+.o-champ{left:15vw;bottom:12vh;width:min(8.8vw,150px);z-index:3;transform:rotate(-12deg)}
+.card-rate{background:linear-gradient(150deg,#251B35,#140F1C);box-shadow:inset 0 0 0 1px rgba(201,163,90,.32)}
+.ev{background:var(--surface)}
+.ev-nav button{box-shadow:inset 0 0 0 1.5px rgba(242,235,221,.5);color:var(--ink)}
+.ev-nav button:hover{background:var(--ink);color:var(--paper)}
+.ev-nav .swiper-pagination-progressbar-fill{background:var(--gold)}
+#night{background:#130C20;box-shadow:inset 0 0 0 1px var(--hair)}
+.hall li{background:var(--surface)}
+.hall figure.loaded + .body{background:rgba(13,10,18,.9)}
+.panel.dark{background:var(--surface);color:var(--ink)}
+input,select,textarea{background-color:var(--paper);color:var(--ink);color-scheme:dark}
+select{background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23E0BF7A' stroke-width='1.5'/%3E%3C/svg%3E") right 16px center no-repeat}
+.map iframe{filter:grayscale(1) invert(.9) contrast(.9)}
+.reel .ph{background:var(--surface);color:var(--muted)}
+footer .mega{font-family:"Cinzel",serif;font-weight:700;letter-spacing:.06em}
+footer .row a:hover{color:var(--gold-hi)}
+.demo-bar{background:rgba(30,23,41,.94);box-shadow:inset 0 0 0 1px rgba(201,163,90,.4),0 10px 30px -10px rgba(0,0,0,.6)}
+@media (max-width:640px){
+  header.top{background:rgba(13,10,18,.92);box-shadow:0 1px 0 var(--hair)}
+  .giant{top:53%;font-size:25vw}
+  .giant .w{display:inline-block}
+  .giant .lux{font-size:3.3vw;margin-top:4vw}
+  .o-chandelier{left:-9vw;top:10vh;width:40vw}
+  .o-crown{left:calc(50% - 17vw);top:16vh;width:34vw}
+  .o-mic{right:4vw;bottom:11vh;width:16vw}
+  .o-champ{left:3vw;bottom:6vh;width:18vw}
+  .hero-foot{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Məzmuna keç</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="lineGold" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#C9A35A" stop-opacity="0"/><stop offset=".35" stop-color="#C9A35A" stop-opacity=".9"/><stop offset=".65" stop-color="#F0DDA8" stop-opacity=".9"/><stop offset="1" stop-color="#C9A35A" stop-opacity="0"/>
+    </linearGradient>
+    <symbol id="crown" viewBox="0 0 64 40"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M8 32 11 8 22 20 32 3 42 20 53 8 56 32Z"/><path d="M9 37H55"/><circle cx="32" cy="3" r="1.6"/><circle cx="11" cy="8" r="1.6"/><circle cx="53" cy="8" r="1.6"/></g></symbol>
+    <symbol id="lotus" viewBox="0 0 64 40"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M32 3C38.5 11.5 38.5 24 32 32 25.5 24 25.5 11.5 32 3Z"/><path d="M32 32C30 22 22 14 14 12 14 22 22 30 32 32Z"/><path d="M32 32C34 22 42 14 50 12 50 22 42 30 32 32Z"/><path d="M32 32C22 32 10 28 3 20 14 18 24 24 32 32Z"/><path d="M32 32C42 32 54 28 61 20 50 18 40 24 32 32Z"/></g></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M5 3h3l2 5-2.5 1.5a11 11 0 0 0 5 5L14 12l5 2v3a2 2 0 0 1-2 2A15 15 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.2A9.7 9.7 0 0 0 3.7 16.9L2.3 21.8l5-1.3A9.7 9.7 0 1 0 12 2.2zm0 17.7a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 19.9zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.8 1c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
+    <symbol id="ne" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 4v16M6 14l6 6 6-6"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M4 12h16M14 6l6 6-6 6"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="snd-off" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M4 9v6h4l5 4V5L8 9H4z"/><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="M17 9l4 6M21 9l-4 6"/></symbol>
+    <symbol id="snd-on" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" d="M4 9v6h4l5 4V5L8 9H4z"/><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.5v13a.8.8 0 0 0 1.2.7l10.4-6.5a.8.8 0 0 0 0-1.4L9.2 4.8A.8.8 0 0 0 8 5.5z"/></symbol>
+    <symbol id="ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="star" viewBox="0 0 20 20"><path fill="currentColor" d="M10 1.5l2.6 5.5 6 .7-4.4 4.1 1.2 5.9L10 14.8 4.6 17.7l1.2-5.9L1.4 7.7l6-.7z"/></symbol>
+  </defs>
+</svg>
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="#main" aria-label="Niel Luxury şadlıq sarayı"><svg width="30" height="19" style="color:var(--gold)"><use href="#crown"/></svg>NIEL<sup>LUXURY</sup></a>
+    <nav class="main" aria-label="Menyu">
+      <a href="#events" id="navEvents" data-i18n="navEvents">Məclislər</a>
+      <a href="#night" id="navNight" data-i18n="navNight">Videolar</a>
+      <a href="#halls" data-i18n="navHalls">Zallar</a>
+      <a href="#contact" data-i18n="navContact">Əlaqə</a>
+    </nav>
+    <div class="right">
+      <div class="lang" role="group" aria-label="Dil / Язык / Language">
+        <button type="button" data-lang="az" aria-pressed="true">Az</button>
+        <button type="button" data-lang="ru" aria-pressed="false">Ru</button>
+        <button type="button" data-lang="en" aria-pressed="false">En</button>
+      </div>
+      <a class="cta-link" href="#contact"><span data-i18n="ctaDate">Tarixi soruş</span><svg width="18" height="18"><use href="#ne"/></svg></a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="h1">
+    <svg class="lights" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M-40 260 C 300 120, 620 420, 980 230 S 1380 120, 1500 220"/>
+      <path d="M-40 330 C 320 190, 640 500, 1000 300 S 1400 190, 1500 300"/>
+      <path d="M-40 640 C 280 520, 700 800, 1040 600 S 1380 520, 1500 610"/>
+      <path d="M-40 700 C 300 600, 720 860, 1060 660 S 1400 600, 1500 690"/>
+    </svg>
+
+    <div class="o o-chandelier" data-depth="0.5"><img src="assets/obj-chandelier.webp" alt="" width="820" height="1089"></div>
+    <h1 class="giant" id="h1" aria-label="Niel Luxury şadlıq sarayı"><span class="w">NIEL</span><span class="lux">LUXURY</span></h1>
+    <div class="o o-crown" data-depth="1.2"><img src="assets/obj-crown.webp" alt="" width="820" height="790"></div>
+    <div class="o o-mic" data-depth="1.5"><img src="assets/obj-mic.webp" alt="" width="493" height="1300"></div>
+    <div class="o o-champ" data-depth="0.9"><img src="assets/obj-champagne.webp" alt="" width="529" height="1400"></div>
+
+    <div class="hero-foot">
+      <div class="wrap">
+        <a class="down" href="#intro"><span class="c"><svg width="20" height="20"><use href="#down"/></svg></span><span data-i18n="scroll">Aşağı sürüşdürün</span></a>
+        <p class="hero-note" data-i18n="heroNote">Şadlıq sarayı, 3-cü mikrorayon dairəsinin yanında</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="intro" id="intro" aria-labelledby="intro-h">
+    <div class="wrap">
+      <div>
+        <h2 id="intro-h"><span data-i18n="introA">Möhtəşəm anlarınız</span> <span class="it" data-i18n="introB">unudulmaz olsun.</span></h2>
+        <p class="lead" data-i18n="lead">Toy, nişan, ad günü və korporativ tədbirlər üçün səhnəsi, işıq şousu və öz mətbəxi olan zal. Tarixinizi yazın, eyni gün cavab verək.</p>
+        <div class="actions">
+          <a class="btn btn-ink" href="#contact" data-i18n="ctaDate">Tarixi soruş</a>
+          <a class="btn btn-line" href="https://wa.me/994504309566" target="_blank" rel="noopener"><svg width="18" height="18"><use href="#wa"/></svg><span data-i18n="ctaWa">WhatsApp-a yaz</span></a>
+        </div>
+        <div class="ticks">
+          <span><svg width="16" height="16"><use href="#check"/></svg><span data-i18n="t1">Toy zalı və banket zalı</span></span>
+          <span><svg width="16" height="16"><use href="#check"/></svg><span data-i18n="t2">Hər gün 09:00 – 00:00</span></span>
+          <span><svg width="16" height="16"><use href="#check"/></svg><span data-i18n="t3">Ceyhun Səlimov 18A</span></span>
+        </div>
+      </div>
+      <aside class="card-rate" aria-label="Google">
+        <div class="big num" id="rateBig">4,3</div>
+        <div class="stars" id="rateStars" aria-hidden="true"><svg width="18" height="18"><use href="#star"/></svg><svg width="18" height="18"><use href="#star"/></svg><svg width="18" height="18"><use href="#star"/></svg><svg width="18" height="18"><use href="#star"/></svg><svg width="18" height="18" style="opacity:.3"><use href="#star"/></svg></div>
+        <p data-i18n="rateP">Google Xəritələrdə 87 qonağın orta qiyməti.</p>
+        <a href="https://maps.app.goo.gl/NVWVKxSY6EkckekF8" target="_blank" rel="noopener" data-i18n="rateBtn">Rəyləri oxu</a>
+        <div class="status-row"><span class="dot" id="statusDot"></span><span id="statusText">09:00 – 00:00</span></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="sec" id="events" aria-labelledby="ev-h">
+    <div class="wrap">
+      <div class="sec-top">
+        <h2 id="ev-h" data-i18n="evH">Hər məclisin öz ab-havası</h2>
+        <p data-i18n="evP">Toydan nişana, ad günündən korporativ tədbirə qədər. Bəzəyi, menyunu və proqramı məclisinizə görə birlikdə qururuq.</p>
+      </div>
+      <div class="events-clip">
+        <div class="swiper" id="evSwiper">
+          <div class="swiper-wrapper" id="evWrap"></div></article>
+          </div>
+        </div>
+      </div>
+      <div class="ev-nav">
+        <button type="button" id="evPrev" aria-label="Əvvəlki"><svg width="20" height="20" style="transform:scaleX(-1)"><use href="#arrow"/></svg></button>
+        <div class="swiper-pagination" id="evBar"></div>
+        <button type="button" id="evNext" aria-label="Növbəti"><svg width="20" height="20"><use href="#arrow"/></svg></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="night" aria-labelledby="night-h">
+    <svg class="grid-lines" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 120 L520 420 L1440 80"/><path d="M0 300 L700 560 L1440 260"/><path d="M200 0 L620 900"/><path d="M1240 0 L820 900"/><path d="M0 760 L720 520 L1440 780"/>
+    </svg>
+    <div class="wrap" style="position:relative;z-index:1">
+      <span class="plaque" data-i18n="plaque">Niel-də bir gecə</span>
+      <div class="sec-top">
+        <h2 id="night-h" data-i18n="nightH">Zaldan canlı kadrlar</h2>
+        <p data-i18n="nightP">Instagram səhifəmizdən son videolar: işıq şousu, gəlin girişi, ilk rəqs.</p>
+      </div>
+      <div class="reels">
+      </div>
+      <div class="night-foot">
+        <p data-i18n="nightMore">Hər həftə yeni məclislər.</p>
+        <a class="btn btn-gold" href="https://www.instagram.com/niel_saray/" target="_blank" rel="noopener"><span data-ig-text>@niel_saray</span><svg width="18" height="18"><use href="#ne"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="halls" aria-labelledby="halls-h">
+    <div class="wrap">
+      <div class="sec-top">
+        <h2 id="halls-h" data-i18n="hallsH">İki zal</h2>
+        <p data-i18n="hallsP">Böyük toy üçün əsas zal, daha yaxın çevrə üçün banket zalı. Hər ikisinə gəlib baxa bilərsiniz.</p>
+      </div>
+      <div class="halls">
+        <article class="hall">
+          <figure data-hall="toy"></figure>
+          <div class="body">
+            <span class="tag" data-i18n="h1tag">böyük məclislər üçün</span>
+            <h3 data-i18n="h1t">Toy zalı</h3>
+            <p data-i18n="h1p">Gəlin-bəyin girişi, ilk rəqs və bütün gecə burada keçir.</p>
+            <ul><li data-i18n="h1a">Səhnə və işıq şousu</li><li data-i18n="h1b">Kristal şamdanlar və dekor</li><li data-i18n="h1c">Bəy-gəlin masası</li></ul>
+          </div>
+          <img class="o-deco" src="assets/obj-chandelier.webp" alt="" loading="lazy" width="820" height="1089">
+        </article>
+        <article class="hall">
+          <figure data-hall="banket"></figure>
+          <div class="body">
+            <span class="tag" data-i18n="h2tag">yaxın çevrə üçün</span>
+            <h3 data-i18n="h2t">Banket zalı</h3>
+            <p data-i18n="h2p">Ad günü, nişan, yubiley və korporativ tədbirlər üçün banket zalı.</p>
+            <ul><li data-i18n="h2a">Qonaq sayına görə düzülüş</li><li data-i18n="h2b">Eyni mətbəx</li><li data-i18n="h2c">Sakit mühit</li></ul>
+          </div>
+          <img class="o-deco" src="assets/obj-champagne.webp" alt="" loading="lazy" width="529" height="1400" style="width:78px;right:40px;top:-24px">
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Real photos: put photos/1.jpg … photos/12.jpg and this section appears with a lightbox -->
+  <section class="sec" id="gallery" aria-labelledby="gal-h" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-top"><h2 id="gal-h" data-i18n="galH">Zalımızdan kadrlar</h2><p data-i18n="galP">Bu şəkillər Niel-də keçən məclislərdəndir.</p></div>
+      <div class="grid" id="grid"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="how" aria-labelledby="how-h" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-top">
+        <h2 id="how-h" data-i18n="howH">Tarixi necə bron etmək olar</h2>
+        <p data-i18n="howP">Toy mövsümündə həftəsonları tez dolur. Tarixiniz bəllidirsə, əvvəlcə onun boş olub-olmadığını soruşun.</p>
+      </div>
+      <ol class="steps">
+        <li><h3 data-i18n="s1h">Tarixi soruşun</h3><p data-i18n="s1p">WhatsApp-a yazın və ya zəng edin: tarix, qonaq sayı, məclisin növü.</p></li>
+        <li><h3 data-i18n="s2h">Zala baxmağa gəlin</h3><p data-i18n="s2p">Zalları gəzin, menyunu və bəzəyi danışaq. Qiymət qonaq sayına görə hesablanır.</p></li>
+        <li><h3 data-i18n="s3h">Günü bron edin</h3><p data-i18n="s3p">Beh verib tarixi təsdiqləyirsiniz. Qalanını məclisə qədər birlikdə hazırlayırıq.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" id="contact" aria-labelledby="contact-h" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-top">
+        <h2 id="contact-h" data-i18n="cH">Tarixinizi soruşun</h2>
+        <p data-i18n="cP">Formu doldurun, sorğunuz hazır mətn kimi WhatsApp-da açılacaq. Sadəcə göndərin.</p>
+      </div>
+      <div class="contact">
+        <div class="panel">
+          <h3 data-i18n="formH">Sorğu</h3>
+          <form class="req" id="reqForm" novalidate>
+            <div class="field"><label for="f-name" data-i18n="fName">Adınız</label><input id="f-name" name="name" autocomplete="name" required><span class="err" id="e-name" aria-live="polite"></span></div>
+            <div class="field"><label for="f-type" data-i18n="fType">Məclis</label>
+              <select id="f-type" name="type"></select></div>
+            <div class="field"><label for="f-date" data-i18n="fDate">Tarix</label><input id="f-date" name="date" type="date"></div>
+            <div class="field"><label for="f-guests" data-i18n="fGuests">Qonaq sayı</label><input id="f-guests" name="guests" type="number" min="10" step="10" inputmode="numeric" class="num"></div>
+            <div class="field full"><label for="f-note" data-i18n="fNote">Əlavə qeyd</label><textarea id="f-note" name="note"></textarea></div>
+            <div class="field full submit-row"><button class="btn btn-ink" type="submit"><svg width="18" height="18"><use href="#wa"/></svg><span data-i18n="fSend">WhatsApp-da göndər</span></button><span class="hint" data-i18n="fHint">Məlumatlarınız yalnız bizə gedir.</span></div>
+          </form>
+        </div>
+        <div class="panel dark">
+          <h3 data-i18n="infoH">Əlaqə</h3>
+          <dl class="info">
+            <div><dt>WhatsApp</dt><dd><a class="num" href="https://wa.me/994504309566" target="_blank" rel="noopener">+994 50 430 95 66</a><br><a class="num" href="https://wa.me/994552262639" target="_blank" rel="noopener">+994 55 226 26 39</a></dd></div>
+            <div><dt data-i18n="phoneLbl">Telefon</dt><dd><a class="num" href="tel:+994124309566">(012) 430 95 66</a></dd></div>
+            <div><dt data-i18n="addrLbl">Ünvan</dt><dd data-i18n="addr">Ceyhun Səlimov küç. 18A, 3-cü mikrorayon dairəsinin yanı, Bakı</dd></div>
+            <div><dt data-i18n="hoursLbl">İş saatları</dt><dd class="num" data-i18n="hoursVal">Hər gün, 09:00 – 00:00</dd></div>
+          </dl>
+          <div class="map"><iframe title="Niel Luxury şadlıq sarayı" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=40.4042504,49.8171857&z=16&output=embed"></iframe></div>
+          <a class="btn btn-line" href="https://maps.app.goo.gl/NVWVKxSY6EkckekF8" target="_blank" rel="noopener"><svg width="17" height="17"><use href="#pin"/></svg><span data-i18n="route">Marşrut qur</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <div><h4 data-i18n="phoneLbl">Telefon</h4><a class="num" href="tel:+994124309566">(012) 430 95 66</a></div>
+      <div><h4>WhatsApp</h4><a class="num" href="https://wa.me/994504309566" target="_blank" rel="noopener">+994 50 430 95 66</a><a class="num" href="https://wa.me/994552262639" target="_blank" rel="noopener">+994 55 226 26 39</a></div>
+      <div><h4 data-i18n="addrLbl">Ünvan</h4><a href="https://maps.app.goo.gl/NVWVKxSY6EkckekF8" target="_blank" rel="noopener" data-i18n="addr">Ceyhun Səlimov küç. 18A, 3-cü mikrorayon dairəsinin yanı, Bakı</a></div>
+      <div><h4>Instagram</h4><a href="https://www.instagram.com/niel_saray/" target="_blank" rel="noopener" data-ig-text>@niel_saray</a></div>
+    </div>
+  </div>
+  <div class="mega foil" aria-hidden="true">NIEL</div>
+  <div class="wrap"><div class="copy"><span>© <span class="num" id="year">2026</span> Niel Luxury şadlıq sarayı</span><span data-i18n="footTag">Möhtəşəm anlarınızın ünvanı</span></div></div>
+</footer>
+
+<div class="callbar">
+  <a class="btn btn-ink" href="https://wa.me/994504309566" target="_blank" rel="noopener"><svg width="18" height="18"><use href="#wa"/></svg>WhatsApp</a>
+  <a class="btn btn-gold" href="tel:+994124309566"><svg width="17" height="17"><use href="#phone"/></svg><span data-i18n="call">Zəng et</span></a>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/glightbox@3.3.0/dist/js/glightbox.min.js" defer></script>
+<script>
+document.addEventListener("DOMContentLoaded", async () => {
+// Content comes from data.json, which the admin panel edits. These defaults are used when the file can't be read.
+const DEFAULTS = {"demo": true, "contact": {"phone": "(012) 430 95 66", "wa1": "+994 50 430 95 66", "wa2": "", "instagram": "niel_saray", "open": "", "close": "", "address": {"az": "Ceyhun Səlimov küç. 18A, 3-cü mikrorayon dairəsinin yanı, Bakı", "ru": "ул. Джейхуна Салимова, 18А, у круга 3-го микрорайона, Баку", "en": "18A Jeyhun Salimov St, by the 3rd Microdistrict circle, Baku"}, "maps": "https://maps.app.goo.gl/NVWVKxSY6EkckekF8"}, "rating": {"value": 4.5, "count": 107, "source": "Google"}, "halls": {"toy": "", "banket": ""}, "gallery": [], "videos": [], "instagramReels": [{"id": "DgciHh-IkZB", "cover": "uploads/cover-dgcihh-ikzb.jpg"}, {"id": "DOa2FChCIYy", "cover": "uploads/cover-doa2fchciyy.jpg"}, {"id": "DfkAbZ_NJbJ", "cover": "uploads/cover-dfkabz-njbj.jpg"}], "events": [{"img": "assets/ev-toy.webp", "title": {"az": "Toy", "ru": "Свадьба", "en": "Wedding"}, "text": {"az": "Səhnə, işıq şousu və canlı musiqi ilə bütün gecə — gəlinin girişindən son rəqsə qədər.", "ru": "Весь вечер со сценой, световым шоу и живой музыкой — от выхода невесты до последнего танца.", "en": "The whole evening with a stage, light show and live music, from the bride's entrance to the last dance."}}, {"img": "assets/ev-nisan.webp", "title": {"az": "Nişan", "ru": "Помолвка", "en": "Engagement"}, "text": {"az": "İki ailənin tanışlığı üçün zərif, yığcam məclis.", "ru": "Изящный камерный вечер для знакомства двух семей.", "en": "An elegant, smaller evening for two families to meet."}}, {"img": "assets/ev-adgunu.webp", "title": {"az": "Ad günü və yubiley", "ru": "День рождения и юбилей", "en": "Birthday and jubilee"}, "text": {"az": "Banket zalında tort, musiqi və sürpriz anlarla bayram.", "ru": "Праздник в банкетном зале: торт, музыка и сюрпризы.", "en": "A celebration in the banquet hall with cake, music and surprises."}}, {"img": "assets/ev-banket.webp", "title": {"az": "Korporativ tədbir", "ru": "Корпоратив", "en": "Corporate event"}, "text": {"az": "Şirkət gecələri, ilsonu tədbirləri və qonaq qəbulları üçün banket zalı.", "ru": "Банкетный зал для корпоративов, новогодних вечеров и приёмов.", "en": "A banquet hall for company evenings, year-end parties and receptions."}}]};
+let D = DEFAULTS;
+try { const r = await fetch("data.json", { cache: "no-cache" }); if (r.ok) D = { ...DEFAULTS, ...(await r.json()) }; } catch {}
+const C = D.contact;
+if (!(C.open && C.close)) {
+  document.querySelector('[data-i18n="t2"]')?.parentElement.setAttribute("hidden", "");
+  document.querySelector(".status-row")?.setAttribute("hidden", "");
+  document.querySelectorAll('[data-i18n="hoursLbl"]').forEach(dt => dt.parentElement.setAttribute("hidden", ""));
+}
+// Concept mode: a small label and no search-engine indexing until the venue approves the site
+if (D.demo) {
+  const m = document.createElement("meta"); m.name = "robots"; m.content = "noindex, nofollow"; document.head.appendChild(m);
+  const bar = document.createElement("div"); bar.className = "demo-bar"; bar.setAttribute("role", "note");
+  bar.innerHTML = "<b>Konsept sayt</b><span data-i18n=\"demoText\">Niel üçün təklif olunan dizayn</span>";
+  document.body.appendChild(bar);
+}
+const intl = s => { let d = String(s || "").replace(/\D/g, ""); if (d.startsWith("0")) d = "994" + d.slice(1); if (d.length === 9) d = "994" + d; return d; };
+const WA1 = intl(C.wa1) || "994504309566";
+const fillVals = s => typeof s !== "string" ? s : s.replaceAll("09:00", C.open || "09:00").replaceAll("00:00", C.close || "00:00").replaceAll("87", String(D.rating.count)).replaceAll("Google", D.rating.source || "Google");
+const T = {
+  az: {},
+  ru: {
+    skip:"Перейти к содержанию", navEvents:"Торжества", navNight:"Видео", navHalls:"Залы", navContact:"Контакты",
+    ctaDate:"Узнать про дату", ctaWa:"Написать в WhatsApp", scroll:"Листайте вниз", heroNote:"Дворец торжеств у круга 3-го микрорайона",
+    introA:"Ваши лучшие моменты", introB:"станут незабываемыми.",
+    lead:"Зал со сценой, световым шоу и своей кухней — для свадеб, помолвок, дней рождения и корпоративов. Напишите дату — ответим в тот же день.",
+    t1:"Свадебный и банкетный залы", t2:"Ежедневно 09:00 – 00:00", t3:"ул. Дж. Салимова, 18А",
+    rateP:"Средняя оценка 87 гостей в Google Картах.", rateBtn:"Читать отзывы",
+    evH:"У каждого праздника своё настроение", evP:"От свадьбы до помолвки, от дня рождения до корпоратива. Оформление, меню и программу собираем вместе под ваш праздник.",
+    plaque:"Один вечер в Niel", nightH:"Живые кадры из зала", nightP:"Свежие видео из нашего Instagram: световое шоу, выход невесты, первый танец.", nightMore:"Новые праздники каждую неделю.", reelLoad:"Видео загружается…", demoText:"Предлагаемый дизайн для Niel", evOther:"Другое", reelOpen:"Смотреть видео в Instagram",
+    hallsH:"Два зала", hallsP:"Большой зал для свадьбы и банкетный зал для круга поближе. Оба можно приехать посмотреть.",
+    h1tag:"для больших торжеств", h1t:"Свадебный зал", h1p:"Выход молодых, первый танец и весь вечер — здесь.",
+    h1a:"Сцена и световое шоу", h1b:"Хрустальные канделябры и декор", h1c:"Стол молодых",
+    h2tag:"для круга поближе", h2t:"Банкетный зал", h2p:"Банкетный зал для дней рождения, помолвок, юбилеев и корпоративов.",
+    h2a:"Рассадка под гостей", h2b:"Та же кухня", h2c:"Спокойная атмосфера",
+    galH:"Кадры из нашего зала", galP:"Эти фото — с торжеств, которые прошли в Niel.",
+    howH:"Как забронировать дату", howP:"В сезон свадеб выходные разбирают быстро. Если дата уже известна, сначала уточните, свободна ли она.",
+    s1h:"Спросите про дату", s1p:"Напишите в WhatsApp или позвоните: дата, число гостей, вид торжества.",
+    s2h:"Приезжайте посмотреть", s2p:"Покажем залы, обсудим меню и оформление. Цена считается по числу гостей.",
+    s3h:"Забронируйте день", s3p:"Вносите задаток и подтверждаете дату. Остальное готовим вместе.",
+    cH:"Узнайте, свободна ли ваша дата", cP:"Заполните форму — заявка откроется в WhatsApp готовым текстом. Останется отправить.",
+    formH:"Заявка", infoH:"Контакты",
+    fName:"Ваше имя", fType:"Торжество", fDate:"Дата", fGuests:"Число гостей", fNote:"Комментарий",
+    fSend:"Отправить в WhatsApp", fHint:"Данные уходят только нам.",
+    phoneLbl:"Телефон", addrLbl:"Адрес", addr:"ул. Джейхуна Салимова, 18А, у круга 3-го микрорайона, Баку",
+    hoursLbl:"Часы работы", hoursVal:"Ежедневно, 09:00 – 00:00", route:"Маршрут", call:"Позвонить", footTag:"Адрес ваших лучших моментов",
+    errName:"Укажите имя, чтобы мы знали, как к вам обращаться.",
+    msg:(f)=>`Здравствуйте! Меня зовут ${f.name}. Хочу узнать про торжество: ${f.type.toLowerCase()}${f.date?`, дата: ${f.date}`:""}${f.guests?`, гостей: ${f.guests}`:""}.${f.note?` ${f.note}`:""}`,
+    open:"Сейчас открыто, до 00:00", closed:"Сейчас закрыто, откроется в 09:00", prev:"Назад", next:"Дальше"
+  },
+  en: {
+    skip:"Skip to content", navEvents:"Events", navNight:"Videos", navHalls:"Halls", navContact:"Contact",
+    ctaDate:"Ask about a date", ctaWa:"Message on WhatsApp", scroll:"Scroll down", heroNote:"Wedding venue by the 3rd Microdistrict circle",
+    introA:"Your grandest moments,", introB:"made unforgettable.",
+    lead:"A hall with a stage, light show and its own kitchen for weddings, engagements, birthdays and corporate events. Send us your date and we'll reply the same day.",
+    t1:"Wedding and banquet halls", t2:"Every day 09:00 – 00:00", t3:"18A Jeyhun Salimov St",
+    rateP:"Average rating from 87 guests on Google Maps.", rateBtn:"Read reviews",
+    evH:"Every celebration has its own mood", evP:"From weddings to engagements, birthdays to corporate events. We plan the decor, menu and programme around your event.",
+    plaque:"A night at Niel", nightH:"Live from the hall", nightP:"Latest videos from our Instagram: the light show, the bride's entrance, the first dance.", nightMore:"New celebrations every week.", reelLoad:"Loading video…", demoText:"Proposed design for Niel", evOther:"Other", reelOpen:"Watch the video on Instagram",
+    hallsH:"Two halls", hallsP:"A main hall for big weddings and a banquet hall for a closer circle. You're welcome to visit both.",
+    h1tag:"for big celebrations", h1t:"Wedding hall", h1p:"The couple's entrance, the first dance and the whole evening happen here.",
+    h1a:"Stage and light show", h1b:"Crystal candelabras and decor", h1c:"The couple's table",
+    h2tag:"for a closer circle", h2t:"Banquet hall", h2p:"A banquet hall for birthdays, engagements, jubilees and corporate events.",
+    h2a:"Seating for your guests", h2b:"Same kitchen", h2c:"Calm atmosphere",
+    galH:"From our hall", galP:"These photos are from celebrations held at Niel.",
+    howH:"How to book your date", howP:"Weekends fill up fast in wedding season. If you have a date, first check that it's free.",
+    s1h:"Ask about the date", s1p:"Message us on WhatsApp or call: date, guest count, type of event.",
+    s2h:"Come and see", s2p:"We'll show you the halls and go through menu and decor. Price depends on guest count.",
+    s3h:"Book the day", s3p:"Pay a deposit to confirm the date. We prepare the rest together.",
+    cH:"Ask about your date", cP:"Fill in the form and your request opens in WhatsApp as ready text. Just send it.",
+    formH:"Request", infoH:"Contact",
+    fName:"Your name", fType:"Event", fDate:"Date", fGuests:"Guests", fNote:"Notes",
+    fSend:"Send on WhatsApp", fHint:"Your details go only to us.",
+    phoneLbl:"Phone", addrLbl:"Address", addr:"18A Jeyhun Salimov St, by the 3rd Microdistrict circle, Baku",
+    hoursLbl:"Opening hours", hoursVal:"Every day, 09:00 – 00:00", route:"Directions", call:"Call", footTag:"Where your grand moments happen",
+    errName:"Enter your name so we know how to address you.",
+    msg:(f)=>`Hello! My name is ${f.name}. I'd like to ask about an event: ${f.type.toLowerCase()}${f.date?`, date: ${f.date}`:""}${f.guests?`, guests: ${f.guests}`:""}.${f.note?` ${f.note}`:""}`,
+    open:"Open now, until 00:00", closed:"Closed now, opens at 09:00", prev:"Previous", next:"Next"
+  }
+};
+document.querySelectorAll("[data-i18n]").forEach(el=>{ T.az[el.dataset.i18n] ??= el.textContent; });
+Object.assign(T.az,{
+  errName:"Adınızı yazın ki, sizə necə müraciət edəcəyimizi bilək.",
+  demoText:"Niel üçün təklif olunan dizayn", evOther:"Digər", reelOpen:"Videonu Instagram-da izləyin", reelLoad:"Video yüklənir…",
+  msg:(f)=>`Salam! Mənim adım ${f.name}. Məclis üçün yazıram: ${f.type.toLowerCase()}${f.date?`, tarix: ${f.date}`:""}${f.guests?`, qonaq sayı: ${f.guests}`:""}.${f.note?` ${f.note}`:""}`,
+  open:"İndi açıqdır, 00:00-dək", closed:"İndi bağlıdır, 09:00-da açılır", prev:"Əvvəlki", next:"Növbəti"
+});
+
+const store = { get(k){ try { return localStorage.getItem(k); } catch { return null; } }, set(k,v){ try { localStorage.setItem(k,v); } catch {} } };
+let lang = store.get("lang") || "az";
+function setLang(l){
+  lang = T[l] ? l : "az";
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-i18n]").forEach(el=>{ const k=el.dataset.i18n; let v=T[lang][k]; if (k==="addr" && C.address?.[lang]) v=C.address[lang]; if(typeof v==="string") el.textContent=fillVals(v); });
+  applyEventTexts();
+  document.getElementById("rateBig").textContent = lang === "en" ? D.rating.value.toFixed(1) : D.rating.value.toFixed(1).replace(".", ",");
+  document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed", b.dataset.lang===lang));
+  document.getElementById("evPrev").setAttribute("aria-label", T[lang].prev);
+  document.getElementById("evNext").setAttribute("aria-label", T[lang].next);
+  store.set("lang", lang);
+  updateStatus();
+}
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+
+function updateStatus(){
+  if (!(C.open && C.close)) return;
+  const now = new Date(Date.now() + 4*3600e3), m = now.getUTCHours()*60 + now.getUTCMinutes();   // Baku, UTC+4
+  const toMin = t => { const [h, mm] = String(t).split(":").map(Number); return h*60 + mm; };
+  const o = toMin(C.open || "09:00"); let c = toMin(C.close || "00:00"); if (c === 0) c = 1440;
+  const open = c > o ? (m >= o && m < c) : (m >= o || m < c);
+  document.getElementById("statusDot").classList.toggle("open", open);
+  document.getElementById("statusText").textContent = fillVals(T[lang][open ? "open" : "closed"]);
+}
+setInterval(updateStatus, 60e3);
+
+const top_ = document.getElementById("top");
+const onScroll = ()=>top_.classList.toggle("solid", scrollY > 60);
+addEventListener("scroll", onScroll, {passive:true}); onScroll();
+
+// ---- Contacts everywhere on the page ----
+document.querySelectorAll('a[href^="tel:"]').forEach(a => { a.href = "tel:+" + intl(C.phone); if (a.classList.contains("num")) a.textContent = C.phone; });
+document.querySelectorAll('a[href*="wa.me/"]').forEach(a => {
+  const which = a.href.includes("994552262639") ? 2 : 1, num = which === 2 ? C.wa2 : C.wa1;
+  if (!intl(num)) { a.hidden = true; if (a.previousElementSibling?.tagName === "BR") a.previousElementSibling.hidden = true; return; }
+  a.href = "https://wa.me/" + intl(num); if (a.classList.contains("num")) a.textContent = num;
+});
+if (C.instagram) {
+  document.querySelectorAll('a[href^="https://www.instagram.com/"]').forEach(a => a.href = `https://www.instagram.com/${C.instagram}/`);
+  document.querySelectorAll("[data-ig-text]").forEach(el => el.textContent = "@" + C.instagram);
+}
+if (C.maps) document.querySelectorAll('a[href^="https://maps.app.goo.gl/"]').forEach(a => a.href = C.maps);
+// rating stars
+document.querySelectorAll("#rateStars svg").forEach((s, i) => s.style.opacity = i < Math.round(D.rating.value) ? 1 : .3);
+// search engines
+try { const ld = JSON.parse(document.getElementById("ld").textContent);
+  ld.aggregateRating = { "@type": "AggregateRating", ratingValue: String(D.rating.value), reviewCount: String(D.rating.count) };
+  ld.telephone = [C.phone, C.wa1, C.wa2].map(intl).filter(Boolean).map(d => "+" + d);
+  document.getElementById("ld").textContent = JSON.stringify(ld); } catch {}
+
+// ---- Videos: own uploads first, otherwise Instagram embeds ----
+const reelsBox = document.querySelector(".reels");
+const svgUse = id => `<svg width="20" height="20" aria-hidden="true"><use href="#${id}"/></svg>`;
+if (D.videos.length) {
+  const vio = new IntersectionObserver(es => es.forEach(e => { const v = e.target; e.isIntersecting ? v.play().catch(()=>{}) : v.pause(); }), { threshold: .5 });
+  D.videos.forEach(item => {
+    const box = document.createElement("div"); box.className = "reel vid";
+    const v = document.createElement("video"); v.src = item.src; v.muted = true; v.loop = true; v.playsInline = true; v.preload = "metadata"; v.setAttribute("aria-label", item.title || "Video");
+    const b = document.createElement("button"); b.type = "button"; b.className = "snd"; b.setAttribute("aria-label", "Səs"); b.innerHTML = svgUse("snd-off");
+    b.addEventListener("click", e => { e.stopPropagation();
+      const on = v.muted; reelsBox.querySelectorAll("video").forEach(o => { o.muted = true; o.nextElementSibling && (o.nextElementSibling.innerHTML = svgUse("snd-off")); });
+      v.muted = !on; b.innerHTML = svgUse(on ? "snd-on" : "snd-off"); if (on) v.play().catch(()=>{}); });
+    box.addEventListener("click", () => v.paused ? v.play().catch(()=>{}) : v.pause());
+    box.append(v, b);
+    if (item.title) { const cap = document.createElement("div"); cap.className = "cap"; cap.textContent = item.title; box.appendChild(cap); }
+    reelsBox.appendChild(box); vio.observe(v);
+  });
+} else if (D.instagramReels.length) {
+  const reelList = D.instagramReels.map(x => typeof x === "string" ? { id: x, cover: "" } : x);
+  const makeFrame = id => {
+    const f = document.createElement("iframe");
+    f.src = `https://www.instagram.com/p/${id}/embed/`;
+    f.title = "Instagram — Niel Luxury"; f.allow = "autoplay; encrypted-media; picture-in-picture"; f.setAttribute("scrolling", "no");
+    return f;
+  };
+  // Video card. With a cover image it shows the real first frame; a click plays the video right here.
+  // Browsers that block Instagram (ad/tracker blockers) follow the link to Instagram instead.
+  const igCard = (box, cover) => {
+    box.textContent = "";
+    const a = document.createElement("a"); a.className = "ig-card" + (cover ? "" : " nocover"); a.target = "_blank"; a.rel = "noopener";
+    a.href = `https://www.instagram.com/p/${box.dataset.reel}/`;
+    if (cover) a.style.backgroundImage = `url("${cover}")`;
+    else { const l = document.createElement("span"); l.className = "lotus-bg"; l.innerHTML = '<svg viewBox="0 0 64 40" aria-hidden="true"><use href="#crown"/></svg>'; a.appendChild(l); }
+    const play = document.createElement("span"); play.className = "play"; play.innerHTML = '<svg width="30" height="30" aria-hidden="true"><use href="#play"/></svg>';
+    const h = document.createElement("span"); h.className = "handle"; h.innerHTML = '<svg width="16" height="16" aria-hidden="true"><use href="#ig"/></svg>';
+    h.append("@" + (C.instagram || "niel_saray"));
+    a.appendChild(play);
+    if (!cover) { const lbl = document.createElement("span"); lbl.className = "lbl"; lbl.dataset.i18n = "reelOpen"; lbl.textContent = T[lang].reelOpen; a.appendChild(lbl); }
+    a.appendChild(h);
+    a.setAttribute("aria-label", T[lang].reelOpen);
+    if (cover) a.addEventListener("click", e => {
+      const f = box.querySelector("iframe");
+      // play here only when the player was checked and is allowed; otherwise the link opens Instagram
+      if (box.dataset.ready === "0" || !f || !f.clientWidth) return;
+      e.preventDefault(); a.remove(); f.style.visibility = "visible";
+    });
+    box.appendChild(a);
+  };
+  // Without a cover: load the Instagram player directly when the section comes near
+  const io = new IntersectionObserver(entries => entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    const box = e.target; io.unobserve(box);
+    const f = makeFrame(box.dataset.reel); f.loading = "lazy";
+    f.addEventListener("load", () => { if (f.clientWidth) box.querySelector(".ph")?.remove(); });
+    box.appendChild(f);
+    const check = () => { if (!f.isConnected || f.clientWidth) return; f.remove(); igCard(box, ""); };
+    setTimeout(check, 700); setTimeout(check, 5000);
+  }), { rootMargin: "600px 900px" });
+  // With a cover: quietly load the player under the card and check whether this browser allows it
+  const pre = new IntersectionObserver(entries => entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    const box = e.target; pre.unobserve(box);
+    const f = makeFrame(box.dataset.reel); f.style.visibility = "hidden"; box.prepend(f);
+    const check = () => { if (!f.isConnected) return; if (f.clientWidth) box.dataset.ready = "1"; else { f.remove(); box.dataset.ready = "0"; } };
+    setTimeout(check, 900); setTimeout(check, 3000);
+  }), { rootMargin: "600px 900px" });
+  reelList.forEach(r => {
+    const box = document.createElement("div"); box.className = "reel"; box.dataset.reel = r.id;
+    reelsBox.appendChild(box);
+    if (r.cover) { igCard(box, r.cover); pre.observe(box); return; }
+    const ph = document.createElement("div"); ph.className = "ph"; ph.dataset.i18n = "reelLoad"; ph.textContent = T[lang]?.reelLoad || T.az.reelLoad || "Video yüklənir…";
+    box.appendChild(ph); io.observe(box);
+  });
+} else {
+  document.getElementById("night").hidden = true; document.getElementById("navNight").hidden = true;
+}
+
+// ---- Hall photos and gallery ----
+document.querySelectorAll("figure[data-hall]").forEach(f => {
+  const src = D.halls[f.dataset.hall]; if (!src) return;
+  const i = new Image(); i.decoding = "async"; i.alt = ""; i.onload = () => f.classList.add("loaded"); i.src = src; f.appendChild(i);
+});
+if (D.gallery.length) {
+  const grid = document.getElementById("grid");
+  D.gallery.forEach(src => { const a = document.createElement("a"); a.href = src; a.className = "glb"; const i = new Image(); i.loading = "lazy"; i.decoding = "async"; i.alt = ""; i.src = src; a.appendChild(i); grid.appendChild(a); });
+  document.getElementById("gallery").classList.add("has");
+  if (window.GLightbox) GLightbox({ selector: ".glb", loop: true });
+}
+
+// ---- Event cards (edited in the admin panel) ----
+const EV = Array.isArray(D.events) ? D.events : DEFAULTS.events;
+const evPick = o => (o && (o[lang] || o.az)) || "";
+const evWrap = document.getElementById("evWrap");
+EV.forEach((e, i) => {
+  const art = document.createElement("article"); art.className = "swiper-slide ev";
+  const pic = document.createElement("picture");
+  if (e.img) { const im = new Image(); im.src = e.img; im.alt = ""; im.loading = "lazy"; im.decoding = "async"; pic.appendChild(im); } else pic.className = "noimg";
+  const body = document.createElement("div"); body.className = "body";
+  const h = document.createElement("h3"); h.dataset.ev = i; h.dataset.f = "title";
+  const t = document.createElement("p"); t.dataset.ev = i; t.dataset.f = "text";
+  body.append(h, t); art.append(pic, body); evWrap.appendChild(art);
+});
+if (!EV.length) { document.getElementById("events").hidden = true; document.getElementById("navEvents").hidden = true; }
+function applyEventTexts() {
+  document.querySelectorAll("[data-ev]").forEach(el => el.textContent = evPick(EV[el.dataset.ev]?.[el.dataset.f]));
+  const sel = document.getElementById("f-type"), keep = sel.selectedIndex;
+  sel.textContent = "";
+  [...EV.map(e => evPick(e.title)), T[lang].evOther].forEach(name => { const o = document.createElement("option"); o.textContent = name; sel.appendChild(o); });
+  if (keep >= 0 && keep < sel.options.length) sel.selectedIndex = keep;
+}
+
+// Events carousel
+if (window.Swiper) new Swiper("#evSwiper", {
+  slidesPerView: 1.15, spaceBetween: 14, grabCursor: true, speed: 700,
+  navigation: { prevEl: "#evPrev", nextEl: "#evNext" },
+  pagination: { el: "#evBar", type: "progressbar" },
+  a11y: { enabled: true },
+  breakpoints: { 640: { slidesPerView: 2.15, spaceBetween: 18 }, 1080: { slidesPerView: 3.2, spaceBetween: 22 } }
+});
+
+// Form → WhatsApp
+const form = document.getElementById("reqForm");
+document.getElementById("f-date").min = new Date().toISOString().slice(0,10);
+form.addEventListener("submit", e=>{
+  e.preventDefault();
+  const name = form.name.value.trim();
+  document.getElementById("e-name").textContent = name ? "" : T[lang].errName;
+  if (!name) return form.name.focus();
+  const text = T[lang].msg({ name, type: form.type.value, date: form.date.value, guests: form.guests.value, note: form.note.value.trim() });
+  window.open("https://wa.me/" + WA1 + "?text=" + encodeURIComponent(text), "_blank", "noopener");
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+setLang(lang);
+
+// ===== Motion =====
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (reduce || !window.gsap) return;
+gsap.registerPlugin(ScrollTrigger);
+gsap.set(".giant", { xPercent: -50, yPercent: -50, x: 0, y: 0 });   // GSAP owns the centring from here
+
+const lenis = window.Lenis ? new Lenis({ lerp: 0.1 }) : null;
+if (lenis) {
+  lenis.on("scroll", ScrollTrigger.update);
+  gsap.ticker.add(t => lenis.raf(t * 1000)); gsap.ticker.lagSmoothing(0);
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener("click", e => {
+    const t = document.querySelector(a.getAttribute("href")); if (!t) return; e.preventDefault(); lenis.scrollTo(t, { offset: -70 });
+  }));
+}
+
+// Draw the gold light lines
+document.querySelectorAll(".lights path").forEach(p => { const L = p.getTotalLength(); p.style.strokeDasharray = L; p.style.strokeDashoffset = L; });
+
+// One page-load sequence: words rise, objects fly in, lines draw
+const objs = gsap.utils.toArray(".hero .o");
+const tl = gsap.timeline({ defaults: { ease: "expo.out" } });
+tl.from(".giant .w", { yPercent: 70, opacity: 0, duration: 1.4, stagger: 0.12 }, 0.1)
+  .from(objs, { opacity: 0, scale: 0.6, y: (i)=> i % 2 ? -160 : 160, rotate: (i)=> i % 2 ? 40 : -40, duration: 1.8, stagger: 0.1 }, 0.35)
+  .to(".lights path", { strokeDashoffset: 0, duration: 2.4, ease: "power2.inOut", stagger: 0.15 }, 0.4)
+  .from(".hero-foot", { opacity: 0, y: 16, duration: 0.8 }, 1.1);
+
+// Gentle idle float + mouse parallax (desktop)
+objs.forEach((o, i) => gsap.to(o.querySelector("img"), { y: i % 2 ? 14 : -14, rotate: i % 2 ? 2 : -2, duration: 3.2 + i * 0.4, ease: "sine.inOut", yoyo: true, repeat: -1 }));
+if (matchMedia("(pointer:fine)").matches) {
+  const movers = objs.map(o => ({ d: parseFloat(o.dataset.depth || 1), x: gsap.quickTo(o, "x", { duration: 1, ease: "power3" }), y: gsap.quickTo(o, "y", { duration: 1, ease: "power3" }) }));
+  const textX = gsap.quickTo(".giant", "x", { duration: 1.2, ease: "power3" });
+  addEventListener("pointermove", e => {
+    const nx = e.clientX / innerWidth - 0.5, ny = e.clientY / innerHeight - 0.5;
+    movers.forEach(m => { m.x(nx * 50 * m.d); m.y(ny * 36 * m.d); });
+    textX(nx * -14);
+  });
+}
+
+// Scroll scene: objects drift apart, wordmark grows and fades
+gsap.timeline({ scrollTrigger: { trigger: ".hero", start: "top top", end: "bottom top", scrub: 0.6 } })
+  .to(".giant", { scale: 1.12, opacity: 0.15, ease: "none" }, 0)
+  .to(".o-chandelier", { xPercent: -40, yPercent: -30, rotate: -18, ease: "none" }, 0)
+  .to(".o-crown", { yPercent: -80, rotate: 14, scale: 1.15, ease: "none" }, 0)
+  .to(".o-mic",   { xPercent: 50, yPercent: 30, rotate: 30, ease: "none" }, 0)
+  .to(".o-champ", { xPercent: -50, yPercent: 30, rotate: -30, ease: "none" }, 0);
+
+// Mega footer wordmark shimmer when it comes in
+gsap.fromTo("footer .mega", { backgroundPosition: "100% 50%" }, { backgroundPosition: "0% 50%", ease: "none", scrollTrigger: { trigger: "footer", start: "top bottom", end: "bottom bottom", scrub: 1 } });
+});
+</script>
+</body>
+</html>
